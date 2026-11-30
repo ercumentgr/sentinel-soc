@@ -1,0 +1,59 @@
+:root { color-scheme: dark; font-family: "Segoe UI", system-ui, sans-serif; background: #101612; color: #eef3e8; }
+body { margin: 0; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 2px solid #c6ed8c; outline-offset: 3px; }
+.sentinel { max-width: 1160px; margin: auto; padding: 0 28px 48px; }
+.masthead, .brand, .connection, .section-heading, .filters, .search { display: flex; align-items: center; }
+.masthead { min-height: 76px; justify-content: space-between; border-bottom: 1px solid #344036; }
+.brand { color: #e7efdf; font-weight: 800; letter-spacing: .18em; gap: 12px; }
+.brand-mark { background: #c6ed8c; color: #152312; padding: 8px; border-radius: 8px; }
+.connection { gap: 7px; color: #bdc5b9; font-size: .84rem; }
+.connection.online, .eyebrow { color: #c6ed8c; }
+.overview { padding: clamp(30px, 5vw, 72px) 0 30px; }
+.eyebrow { font-family: Consolas, monospace; letter-spacing: .17em; font-size: .78rem; }
+h1 { font-size: clamp(2.55rem, 7vw, 5.4rem); letter-spacing: -.075em; line-height: 1.03; margin: 12px 0; font-weight: 750; }
+h1 span { color: #c6ed8c; }
+.overview p, .detail-title p, .section-heading span, dt, .empty { color: #aebbac; }
+.metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 30px; }
+.metric { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; padding: 16px; border: 1px solid #344036; border-radius: 10px; background: #1a241b; }
+.metric svg { color: #c6ed8c; }
+.metric strong { font-size: 1.6rem; font-variant-numeric: tabular-nums; }
+.workspace { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: start; gap: 16px; }
+.feed, .detail { min-width: 0; border: 1px solid #344036; border-radius: 12px; background: #161f17; padding: 20px; }
+.section-heading { justify-content: space-between; gap: 10px; }
+.section-heading h2 { font-size: 1.15rem; font-weight: 700; }
+.section-heading span { font: .8rem Consolas, monospace; }
+.filters { gap: 8px; margin: 15px 0; flex-wrap: wrap; }
+.search { gap: 8px; flex: 1; min-width: min(230px, 100%); background: #101612; border-radius: 7px; padding: 9px 11px; color: #aebbac; }
+.search input { flex: 1; width: 0; color: #eef3e8; background: transparent; border: 0; }
+.filter { padding: 8px 11px; border: 1px solid #49594a; border-radius: 7px; color: #e6ecdf; }
+.filter[aria-pressed=true] { background: #c6ed8c; color: #152312; }
+.event-list { max-height: 480px; overflow: auto; }
+.event-row { display: flex; align-items: center; text-align: left; width: 100%; gap: 11px; padding: 12px 10px; border: 1px solid transparent; border-bottom-color: #344036; border-radius: 7px; color: #eef3e8; }
+.event-row[aria-pressed=true] { border-color: #688254; background: #243326; }
+.event-row svg { color: #a9ca9b; flex-shrink: 0; }
+.row-name { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.row-name small { display: block; color: #aebbac; }
+.score { color: #c6ed8c; font: 700 1.15rem Consolas, monospace; white-space: nowrap; }
+.score.high { color: #ffb598; }
+.score small { color: #aebbac; font-size: .72rem; }
+.detail-title { margin: 16px 0; overflow-wrap: anywhere; }
+.detail-title h3 { font: 700 1.4rem Consolas, monospace; }
+.detail-title p { font-size: .85rem; }
+.detail dl { border-block: 1px solid #344036; padding: 8px 0; }
+.detail dl div { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; }
+.detail dd { text-align: right; overflow-wrap: anywhere; min-width: 0; }
+.detail h4 { color: #c6ed8c; margin-top: 16px; font-weight: 650; }
+.chain, .analysis { padding: 12px; margin: 6px 0 0; background: #101612; border-radius: 7px; overflow-wrap: anywhere; }
+.chain { font: .84rem Consolas, monospace; }
+.empty { padding: 16px 0; }
+@media (max-width: 720px) { .sentinel { padding-inline: 14px; } .workspace { grid-template-columns: 1fr; } .metric { grid-template-columns: 1fr; padding: 11px; } .metric span { font-size: .8rem; } .feed, .detail { padding: 14px; } }
+.metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.review-form { display: grid; gap: 8px; margin: 12px 0; }
+.review-form label, .review-time { color: #aebbac; font-size: .86rem; }
+.review-form input { background: #101612; border: 1px solid #49594a; border-radius: 7px; padding: 8px 10px; }
+.review-form button { justify-self: start; }
+.review-form button:disabled { opacity: .65; cursor: wait; }
+.review-form [role=alert] { color: #ffb598; }
+@media (max-width: 900px) { .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

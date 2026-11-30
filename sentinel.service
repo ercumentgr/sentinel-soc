@@ -1,0 +1,14 @@
+[Unit]
+Description=Sentinel eBPF Cybersecurity Agent
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/ubuntu
+EnvironmentFile=/etc/sentinel/agent.env
+ExecStart=/home/ubuntu/sentinel_env/bin/python3 /home/ubuntu/sentinel.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
